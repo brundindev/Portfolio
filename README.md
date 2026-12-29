@@ -1,5 +1,5 @@
 <h2 align="center">
-  Portfolio @brundindev - v1.0<br/>
+  Portfolio @brundindev - v2.0<br/>
   <a href="https://brundindev-portfolio.vercel.app/" target="_blank">WEB</a>
 </h2>
 <div align="center">
@@ -35,15 +35,26 @@ Mi portfolio personal <a href="https://brundindev-portfolio.vercel.app/" target=
 
 Este proyecto fue construido utilizando las siguientes tecnologías:
 
-- React.js
-- Typescript
-- Cursor
-- Next.js
+- React 19
+- WebGL2, sin librerías: 262.144 partículas con física en la GPU
+- Vite 8
 - Vercel
+
+## Desarrollo
+
+```bash
+npm ci
+npm run dev      # desarrollo
+npm run build    # compila en dist/
+npm run preview  # sirve dist/ con las mismas cabeceras de seguridad que producción
+npm audit
+```
 
 ## Características
 
-**📖 Diseño Multi-Página**
+**🌌 Un solo vuelo continuo por un enjambre de partículas**
+
+**♿ Versión de lectura con movimiento reducido o sin WebGL2**
 
 **📱 Completamente Responsive**
 

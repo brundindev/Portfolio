@@ -1,1 +1,11 @@
 node_modules
+dist
+build
+.vercel
+.env
+.env.*
+!.env.example
+*.pem
+*.log
+.DS_Store
+dist-ssr
