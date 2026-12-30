@@ -86,4 +86,3 @@ export const redes = [
   ["linkedin", "LinkedIn", "https://www.linkedin.com/in/alejandrojimenezb/"],
   ["instagram", "Instagram", "https://www.instagram.com/brundindev"],
 ];
-export const repo = "https://github.com/brundindev/Portfolio";

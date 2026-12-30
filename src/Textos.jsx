@@ -80,7 +80,7 @@ function Textos({ dias, lectura, solo, titulo }) {
     contacto: (
       <section id="contacto" aria-label="Contacto">
         <T de="contacto" c="c"><h2>Encuéntrame en</h2><p>Siéntete libre de conectar conmigo</p><ul className="redes">{d.redes.map(([id, n, u]) => <li key={id}><Fuera href={u}><Icono id={id} />{n}</Fuera></li>)}</ul></T>
-        <T de="pie" c="c"><footer className="pie"><span>Designed and Developed by @brundindev</span><Fuera href={d.repo}>Código de esta web</Fuera><span>Copyright © {new Date().getFullYear()} BD</span></footer></T>
+        <T de="pie" c="c"><footer className="pie"><span>Designed and Developed by @brundindev</span><span>Copyright © {new Date().getFullYear()} BD</span></footer></T>
       </section>
     ),
   };
